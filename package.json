@@ -1,0 +1,40 @@
+{
+  "name": "typst-pkg-dev",
+  "displayName": "Typst Package Dev Kit",
+  "description": "Extensions for developing Typst packages, including Rust/WASM plugins, with a justfile workflow.",
+  "version": "1.0.0",
+  "publisher": "munr0",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/munr0/vscode-typst-pkg-dev"
+  },
+  "bugs": {
+    "url": "https://github.com/munr0/vscode-typst-pkg-dev/issues"
+  },
+  "engines": {
+    "vscode": "^1.97.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "keywords": [
+    "typst",
+    "typst package",
+    "typst plugin",
+    "typst universe",
+    "typst template",
+    "typst.toml",
+    "tinymist",
+    "typstyle",
+    "wasm plugin",
+    "developer"
+  ],
+  "extensionPack": [
+    "myriad-dreamin.tinymist",
+    "nefrob.vscode-just-syntax",
+    "tamasfe.even-better-toml",
+    "rust-lang.rust-analyzer"
+  ]
+}

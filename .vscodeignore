@@ -1,0 +1,5 @@
+.env
+.gitignore
+justfile
+*.vsix
+icon.svg
