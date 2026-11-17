@@ -1,4 +1,9 @@
 # Typst Package Dev Kit
+<img width="96" alt="{t}" src="icon.png" align="right"/>
+
+[![VS Marketplace](https://vsmarketplacebadges.dev/version-short/munr0.typst-pkg-dev.svg)](https://marketplace.visualstudio.com/items?itemName=munr0.typst-pkg-dev)
+[![Installs](https://vsmarketplacebadges.dev/installs-short/munr0.typst-pkg-dev.svg)](https://marketplace.visualstudio.com/items?itemName=munr0.typst-pkg-dev)
+[![License: MIT](https://img.shields.io/github/license/munr0/vscode-typst-pkg-dev)](LICENSE)
 
 An extension pack for developing [Typst Universe](https://typst.app/universe/) packages, designed for use with the [typst-community package template](https://github.com/typst-community/typst-package-template).
 
